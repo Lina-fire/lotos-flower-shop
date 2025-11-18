@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>О нас - Lotos</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Дополнительные фреймворки -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Навигация -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <img src="./images/logo.svg" alt="Lotos" class="logo" style="height: 40px;">
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav me-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Главная</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="catalog.html">Каталог</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="about.html">О нас</a>
+                    </li>
+                </ul>
+                <ul class="navbar-nav">
+                    <li class="nav-item">
+                        <a class="nav-link position-relative" href="cart.html">
+                            <i class="fas fa-shopping-cart"></i>
+                            <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill" style="background-color: rgba(161, 114, 114, 0.87);">0</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="./login.html">
+                            <i class="fas fa-user"></i>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Заголовок -->
+    <section class="bg-light py-4">
+        <div class="container">
+            <h1 class="section-title animate__animated animate__fadeInDown">О нашей компании</h1>
+            <p class="lead animate__animated animate__fadeInUp animate__delay-1s">Узнайте больше о нашем магазине и команде</p>
+        </div>
+    </section>
+
+    <!-- Наша команда -->
+    <section class="py-5">
+        <div class="container">
+            <h2 class="section-title text-center mb-5" data-aos="fade-up">Наши флористы</h2>
+            <div class="row justify-content-center">
+                <div class="col-md-4 mb-4" data-aos="fade-up" data-aos-delay="100">
+                    <div class="team-member text-center">
+                        <div class="team-avatar mx-auto mb-3">
+                            <img src="./images/ava3.jpg" 
+                                 alt="Анна" 
+                                 class="rounded-circle shadow-sm">
+                        </div>
+                        <h4 class="mb-2">Анна</h4>
+                        <p class="text-pudro-pink fw-bold mb-2">Старший флорист</p>
+                        <p class="text-muted mb-3">Опыт работы: 8 лет</p>
+                        <p class="small">Специализируется на классических букетах и европейских композициях</p>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4" data-aos="fade-up" data-aos-delay="200">
+                    <div class="team-member text-center">
+                        <div class="team-avatar mx-auto mb-3">
+                            <img src="./images/avatarka.png" 
+                                 alt="Мария" 
+                                 class="rounded-circle shadow-sm">
+                        </div>
+                        <h4 class="mb-2">Мария</h4>
+                        <p class="text-pudro-pink fw-bold mb-2">Флорист-дизайнер</p>
+                        <p class="text-muted mb-3">Опыт работы: 5 лет</p>
+                        <p class="small">Создает уникальные современные композиции и тематические букеты</p>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4" data-aos="fade-up" data-aos-delay="300">
+                    <div class="team-member text-center">
+                        <div class="team-avatar mx-auto mb-3">
+                            <img src="./images/ava.jpg" 
+                                 alt="Елена" 
+                                 class="rounded-circle shadow-sm">
+                        </div>
+                        <h4 class="mb-2">Елена</h4>
+                        <p class="text-pudro-pink fw-bold mb-2">Специалист по свадебным букетам</p>
+                        <p class="text-muted mb-3">Опыт работы: 6 лет</p>
+                        <p class="small">Эксперт в создании свадебных букетов и оформлении мероприятий</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Директор -->
+    <section class="py-5 bg-light">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-md-6" data-aos="fade-right">
+                    <div class="text-center">
+                        <img width="350" height="350" src="./images/director.jpg" 
+                             alt="Директор" 
+                             class="img-fluid rounded shadow-lg director-img">
+                    </div>
+                </div>
+                <div class="col-md-6" data-aos="fade-left">
+                    <h2 class="section-title">Слово директора</h2>
+                    <div class="director-quote p-4 mb-4">
+                        <p class="mb-0 fs-5">"Мы создали Lotos с любовью к цветам и желанием дарить радость нашим клиентам. Каждый букет - это не просто композиция, это эмоция, которую мы вкладываем в свою работу."</p>
+                    </div>
+                    <h4 class="text-pudro-pink">Ольга Иванова</h4>
+                    <p class="fw-bold">Основатель и директор магазина Lotos</p>
+                    <p class="text-muted">Опыт работы во флористике: 12 лет</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- История и ценности -->
+    <section class="py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-8 mx-auto">
+                    <div class="text-center mb-5" data-aos="zoom-in">
+                        <h2 class="section-title">Наша история и ценности</h2>
+                        <p class="lead">Путь от маленькой цветочной лавки до успешного магазина</p>
+                    </div>
+
+                    <!-- История компании -->
+                    <div class="story-timeline mb-5">
+                        <div class="timeline-item" data-aos="fade-right">
+                            <div class="timeline-year">2015</div>
+                            <div class="timeline-content">
+                                <h4 class="text-pudro-pink">Основание компании</h4>
+                                <p>Магазин Lotos был основан с целью создания уникальных цветочных композиций, которые дарят эмоции и запоминаются надолго.</p>
+                            </div>
+                        </div>
+                        <div class="timeline-item" data-aos="fade-left">
+                            <div class="timeline-year">2018</div>
+                            <div class="timeline-content">
+                                <h4 class="text-pudro-pink">Расширение команды</h4>
+                                <p>К нам присоединились профессиональные флористы, что позволило расширить ассортимент и улучшить качество услуг.</p>
+                            </div>
+                        </div>
+                        <div class="timeline-item" data-aos="fade-right">
+                            <div class="timeline-year">2020</div>
+                            <div class="timeline-content">
+                                <h4 class="text-pudro-pink">500+ свадеб</h4>
+                                <p>Мы достигли важной вехи - участвовали в более чем 500 свадьбах, создавая незабываемые букеты для невест.</p>
+                            </div>
+                        </div>
+                        <div class="timeline-item" data-aos="fade-left">
+                            <div class="timeline-year">2023</div>
+                            <div class="timeline-content">
+                                <h4 class="text-pudro-pink">Тысячи довольных клиентов</h4>
+                                <p>За годы работы мы подарили радость тысячам клиентов в важные моменты их жизни.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Наши ценности -->
+                    <div class="values-section">
+                        <h3 class="text-center mb-4" data-aos="fade-up">Наши ценности</h3>
+                        <div class="row">
+                            <div class="col-md-6 mb-4" data-aos="flip-left">
+                                <div class="value-card text-center p-4 h-100">
+                                    <div class="value-icon mb-3">
+                                        <i class="fas fa-star fa-2x text-pudro-pink"></i>
+                                    </div>
+                                    <h5 class="text-pudro-pink">Качество</h5>
+                                    <p class="mb-0">Используем только свежие цветы от проверенных поставщиков с безупречной репутацией</p>
+                                </div>
+                            </div>
+                            <div class="col-md-6 mb-4" data-aos="flip-right">
+                                <div class="value-card text-center p-4 h-100">
+                                    <div class="value-icon mb-3">
+                                        <i class="fas fa-palette fa-2x text-pudro-pink"></i>
+                                    </div>
+                                    <h5 class="text-pudro-pink">Креативность</h5>
+                                    <p class="mb-0">Создаем уникальные букеты для каждого клиента, учитывая индивидуальные пожелания</p>
+                                </div>
+                            </div>
+                            <div class="col-md-6 mb-4" data-aos="flip-left">
+                                <div class="value-card text-center p-4 h-100">
+                                    <div class="value-icon mb-3">
+                                        <i class="fas fa-handshake fa-2x text-pudro-pink"></i>
+                                    </div>
+                                    <h5 class="text-pudro-pink">Ответственность</h5>
+                                    <p class="mb-0">Всегда выполняем обещания и соблюдаем сроки, ценим доверие наших клиентов</p>
+                                </div>
+                            </div>
+                            <div class="col-md-6 mb-4" data-aos="flip-right">
+                                <div class="value-card text-center p-4 h-100">
+                                    <div class="value-icon mb-3">
+                                        <i class="fas fa-heart fa-2x text-pudro-pink"></i>
+                                    </div>
+                                    <h5 class="text-pudro-pink">Забота</h5>
+                                    <p class="mb-0">Внимательно относимся к пожеланиям каждого клиента, создавая комфортный опыт</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Футер -->
+    <footer class="bg-dark text-light py-4">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4 mb-3">
+                    <h5>Контакты</h5>
+                    <p><i class="fas fa-phone me-2"></i>+7 (123) 456-78-90</p>
+                    <p><i class="fas fa-envelope me-2"></i>info@lotos-flowers.ru</p>
+                    <p><i class="fas fa-map-marker-alt me-2"></i>ул. Цветочная, 15</p>
+                </div>
+                <div class="col-md-4 mb-3">
+                    <h5>Часы работы</h5>
+                    <p>Пн-Вс: 9:00 - 21:00</p>
+                    <div class="mt-3">
+                        <a href="#" class="text-light me-3"><i class="fab fa-instagram fa-lg"></i></a>
+                        <a href="#" class="text-light me-3"><i class="fab fa-vk fa-lg"></i></a>
+                        <a href="#" class="text-light"><i class="fab fa-telegram fa-lg"></i></a>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-3">
+                    <h5>О компании</h5>
+                    <p>Магазин цветов и подарков Lotos - создаем красоту с 2015 года.</p>
+                </div>
+            </div>
+            <hr class="bg-light">
+            <div class="text-center">
+                <p>&copy; 2023 Магазин цветов и подарков Lotos. Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+    <!-- Скрипты для дополнительных фреймворков -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
