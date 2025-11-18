@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Корзина - Lotos</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Навигация -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <img src="./images/logo.svg" alt="Lotos" class="logo">
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav me-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Главная</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="catalog.html">Каталог</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="about.html">О нас</a>
+                    </li>
+                </ul>
+                <ul class="navbar-nav">
+                    <li class="nav-item">
+                        <a class="nav-link active position-relative" href="cart.html">
+                            <i class="fas fa-shopping-cart"></i>
+                            <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill" style="background-color: rgba(161, 114, 114, 0.87);">0</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="./login.html">
+                            <i class="fas fa-user"></i>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <!-- Заголовок -->
+    <section class="bg-light py-4">
+        <div class="container">
+            <h1 class="section-title">Корзина покупок</h1>
+        </div>
+    </section>
+
+    <!-- Содержимое корзины -->
+    <section class="py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-8">
+                    <div class="card shadow-sm mb-4">
+                        <div class="card-body">
+                            <h5 class="card-title">Товары в корзине</h5>
+                            
+                            <!-- Элемент корзины 1 -->
+                            <div class="row align-items-center border-bottom py-3">
+                                <div class="col-md-2">
+                                    <img src="./images/букет2.png" alt="Розы и пионы" class="cart-item-image">
+                                </div>
+                                <div class="col-md-4">
+                                    <h6>Розы и пионы</h6>
+                                    <p class="text-muted small">Нежный букет из свежих роз и пионов</p>
+                                </div>
+                                <div class="col-md-2">
+                                    <div class="input-group input-group-sm">
+                                        <button class="btn btn-outline-secondary" type="button">-</button>
+                                        <input type="text" class="form-control text-center" value="1">
+                                        <button class="btn btn-outline-secondary" type="button">+</button>
+                                    </div>
+                                </div>
+                                <div class="col-md-2">
+                                    <span class="fw-bold">₽ 2 490</span>
+                                </div>
+                                <div class="col-md-2 text-end">
+                                    <button class="btn btn-outline-danger btn-sm"><i class="fas fa-trash"></i></button>
+                                </div>
+                            </div>
+                            
+                            <!-- Элемент корзины 2 -->
+                            <div class="row align-items-center border-bottom py-3">
+                                <div class="col-md-2">
+                                    <img src="./images/букет3.png" alt="Свадебный букет" class="cart-item-image">
+                                </div>
+                                <div class="col-md-4">
+                                    <h6>Свадебный букет</h6>
+                                    <p class="text-muted small">Элегантный букет для невесты</p>
+                                </div>
+                                <div class="col-md-2">
+                                    <div class="input-group input-group-sm">
+                                        <button class="btn btn-outline-secondary" type="button">-</button>
+                                        <input type="text" class="form-control text-center" value="1">
+                                        <button class="btn btn-outline-secondary" type="button">+</button>
+                                    </div>
+                                </div>
+                                <div class="col-md-2">
+                                    <span class="fw-bold">₽ 2 490</span>
+                                </div>
+                                <div class="col-md-2 text-end">
+                                    <button class="btn btn-outline-danger btn-sm"><i class="fas fa-trash"></i></button>
+                                </div>
+                            </div>
+                            
+                            <!-- Элемент корзины 3 -->
+                            <div class="row align-items-center py-3">
+                                <div class="col-md-2">
+                                    <img src="./images/букет1.png" alt="Экзотический микс" class="cart-item-image">
+                                </div>
+                                <div class="col-md-4">
+                                    <h6>Экзотический микс</h6>
+                                    <p class="text-muted small">Яркая композиция из экзотических цветов</p>
+                                </div>
+                                <div class="col-md-2">
+                                    <div class="input-group input-group-sm">
+                                        <button class="btn btn-outline-secondary" type="button">-</button>
+                                        <input type="text" class="form-control text-center" value="1">
+                                        <button class="btn btn-outline-secondary" type="button">+</button>
+                                    </div>
+                                </div>
+                                <div class="col-md-2">
+                                    <span class="fw-bold">₽ 2 490</span>
+                                </div>
+                                <div class="col-md-2 text-end">
+                                    <button class="btn btn-outline-danger btn-sm"><i class="fas fa-trash"></i></button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="d-flex justify-content-between">
+                        <a href="catalog.html" class="btn btn-outline-danger">Продолжить покупки</a>
+                        <button class="btn btn-danger">Очистить корзину</button>
+                    </div>
+                </div>
+                
+                <!-- Итоги заказа -->
+                <div class="col-lg-4">
+                    <div class="card shadow-sm">
+                        <div class="card-body">
+                            <h5 class="card-title">Итоги заказа</h5>
+                            <div class="d-flex justify-content-between mb-2">
+                                <span>Товары (3)</span>
+                                <span>₽ 10 540</span>
+                            </div>
+                            <div class="d-flex justify-content-between mb-2">
+                                <span>Доставка</span>
+                                <span>₽ 500</span>
+                            </div>
+                            <hr>
+                            <div class="d-flex justify-content-between mb-3">
+                                <strong>Итого</strong>
+                                <strong class="fw-bold">₽ 11 040</strong>
+                            </div>
+                            <a href="checkout.html" class="btn btn-danger w-100">Оформить заказ</a>
+                        </div>
+                    </div>
+                    
+                    <div class="card shadow-sm mt-4">
+                        <div class="card-body">
+                            <h6>Промокод</h6>
+                            <div class="input-group mb-3">
+                                <input type="text" class="form-control" placeholder="Введите промокод">
+                                <button class="btn btn-outline-danger" type="button">Применить</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Футер -->
+    <footer class="bg-dark text-light py-4">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4 mb-3">
+                    <h5>Контакты</h5>
+                    <p><i class="fas fa-phone me-2"></i>+7 (123) 456-78-90</p>
+                    <p><i class="fas fa-envelope me-2"></i>info@lotos-flowers.ru</p>
+                    <p><i class="fas fa-map-marker-alt me-2"></i>ул. Цветочная, 15</p>
+                </div>
+                <div class="col-md-4 mb-3">
+                    <h5>Часы работы</h5>
+                    <p>Пн-Вс: 9:00 - 21:00</p>
+                    <div class="mt-3">
+                        <a href="#" class="text-light me-3"><i class="fab fa-instagram fa-lg"></i></a>
+                        <a href="#" class="text-light me-3"><i class="fab fa-vk fa-lg"></i></a>
+                        <a href="#" class="text-light"><i class="fab fa-telegram fa-lg"></i></a>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-3">
+                    <h5>О компании</h5>
+                    <p>Магазин цветов и подарков Lotos - создаем красоту с 2015 года.</p>
+                </div>
+            </div>
+            <hr class="bg-light">
+            <div class="text-center">
+                <p>&copy; 2023 Магазин цветов и подарков Lotos. Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+    <script src="js/script.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

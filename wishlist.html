@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Избранное - Lotos</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <!-- Навигация -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <img src="./images/logo.svg" alt="Lotos" class="logo">
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav me-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Главная</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="catalog.html">Каталог</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="about.html">О нас</a>
+                    </li>
+                </ul>
+                <ul class="navbar-nav">
+                    <li class="nav-item">
+                        <a class="nav-link position-relative" href="cart.html">
+                            <i class="fas fa-shopping-cart"></i>
+                            <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill"
+                                style="background-color: rgba(161, 114, 114, 0.87);">2</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="account.html">
+                            <i class="fas fa-user"></i> Личный кабинет
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Заголовок -->
+    <section class="bg-light py-4">
+        <div class="container">
+            <h1 class="section-title">Избранное</h1>
+        </div>
+    </section>
+
+    <!-- Избранное -->
+    <section class="py-5">
+        <div class="container">
+            <div class="row">
+                <!-- Боковое меню -->
+                <div class="col-md-4 mb-4">
+                    <div class="account-section">
+                        <div class="text-center mb-4">
+                            <div class="bg-pudro-pink rounded-circle d-inline-flex align-items-center justify-content-center mb-3"
+                                style="width: 80px; height: 80px;">
+                                <i class="fas fa-user text-white fa-2x"></i>
+                            </div>
+                            <h5>Полина Иванова</h5>
+                            <p class="text-muted">polina@example.com</p>
+                        </div>
+
+                        <ul class="account-menu">
+                            <li><a href="profile.html"><i class="fas fa-user me-2"></i>Профиль</a></li>
+                            <li><a href="orders.html"><i class="fas fa-shopping-bag me-2"></i>Мои заказы</a></li>
+                            <li><a href="addresses.html"><i class="fas fa-map-marker-alt me-2"></i>Адреса доставки</a>
+                            </li>
+                            <li><a href="wishlist.html" class="active"><i class="fas fa-heart me-2"></i>Избранное</a>
+                            </li>
+                            <li><a href="settings.html"><i class="fas fa-cog me-2"></i>Настройки</a></li>
+                            <li><a href="index.html"><i class="fas fa-sign-out-alt me-2"></i>Выйти</a></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Основной контент -->
+                <div class="col-md-8">
+                    <div class="card shadow-sm">
+                        <div class="card-header bg-white d-flex justify-content-between align-items-center">
+                            <h4 class="mb-0"><i class="fas fa-heart me-2"></i>Мои избранные товары</h4>
+                            <span class="badge bg-pudro-pink">4 товара</span>
+                        </div>
+                        <div class="card-body">
+                            <div class="row">
+                                <!-- Товар 1 -->
+                                <div class="col-md-6 mb-4">
+                                    <div class="card product-card position-relative">
+                                        <button class="btn wishlist-btn position-absolute" style="z-index: 10;">
+                                            <i class="fas fa-heart text-pudro-pink"></i>
+                                        </button>
+                                        <img src="./images/букет1.png" class="card-img-top" alt="Розы и пионы">
+                                        <div class="card-body">
+                                            <h5 class="card-title">Розы и пионы</h5>
+                                            <p class="card-text">Нежный букет из свежих роз и пионов</p>
+                                            <div class="d-flex justify-content-between align-items-center">
+                                                <strong>2 490 ₽</strong>
+                                                <button class="btn btn-primary-wshl btn-sm">В корзину</button>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Товар 2 -->
+                                <div class="col-md-6 mb-4">
+                                    <div class="card product-card position-relative">
+                                        <button class="btn wishlist-btn position-absolute" style="z-index: 10;">
+                                            <i class="fas fa-heart text-pudro-pink"></i>
+                                        </button>
+                                        <img src="./images/букет2.png" class="card-img-top" alt="Свадебный букет">
+                                        <div class="card-body">
+                                            <h5 class="card-title">Свадебный букет</h5>
+                                            <p class="card-text">Элегантный букет для невесты</p>
+                                            <div class="d-flex justify-content-between align-items-center">
+                                                <strong>3 850 ₽</strong>
+                                                <button class="btn btn-primary-wshl btn-sm">В корзину</button>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Товар 3 -->
+                                <div class="col-md-6 mb-4">
+                                    <div class="card product-card position-relative">
+                                        <button class="btn wishlist-btn position-absolute" style="z-index: 10;">
+                                            <i class="fas fa-heart text-pudro-pink"></i>
+                                        </button>
+                                        <img src="./images/букет3.png" class="card-img-top" alt="Экзотический микс">
+                                        <div class="card-body">
+                                            <h5 class="card-title">Экзотический микс</h5>
+                                            <p class="card-text">Яркая композиция из экзотических цветов</p>
+                                            <div class="d-flex justify-content-between align-items-center">
+                                                <strong>3 250 ₽</strong>
+                                                <button class="btn btn-primary-wshl btn-sm">В корзину</button>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Товар 4 -->
+                                <div class="col-md-6 mb-4">
+                                    <div class="card product-card position-relative">
+                                        <button class="btn wishlist-btn position-absolute" style="z-index: 10;">
+                                            <i class="fas fa-heart text-pudro-pink"></i>
+                                        </button>
+                                        <img src="./images/букет4.png" class="card-img-top" alt="Весенние тюльпаны">
+                                        <div class="card-body">
+                                            <h5 class="card-title">Весенние тюльпаны</h5>
+                                            <p class="card-text">Свежий букет из разноцветных тюльпанов</p>
+                                            <div class="d-flex justify-content-between align-items-center">
+                                                <strong>1 790 ₽</strong>
+                                                <button class="btn btn-primary-wshl btn-sm">В корзину</button>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="text-center mt-4">
+                                <button class="btn btn-outline-primary me-2">
+                                    <i class="fas fa-shopping-cart me-2"></i>Добавить все в корзину
+                                </button>
+                                <button class="btn btn-outline-danger">
+                                    <i class="fas fa-trash me-2"></i>Очистить избранное
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Футер -->
+    <footer class="bg-dark text-light py-4">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4 mb-3">
+                    <h5>Контакты</h5>
+                    <p><i class="fas fa-phone me-2"></i>+7 (123) 456-78-90</p>
+                    <p><i class="fas fa-envelope me-2"></i>info@lotos-flowers.ru</p>
+                    <p><i class="fas fa-map-marker-alt me-2"></i>ул. Цветочная, 15</p>
+                </div>
+                <div class="col-md-4 mb-3">
+                    <h5>Часы работы</h5>
+                    <p>Пн-Вс: 9:00 - 21:00</p>
+                    <div class="mt-3">
+                        <a href="#" class="text-light me-3"><i class="fab fa-instagram fa-lg"></i></a>
+                        <a href="#" class="text-light me-3"><i class="fab fa-vk fa-lg"></i></a>
+                        <a href="#" class="text-light"><i class="fab fa-telegram fa-lg"></i></a>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-3">
+                    <h5>О компании</h5>
+                    <p>Магазин цветов и подарков Lotos - создаем красоту с 2015 года.</p>
+                </div>
+            </div>
+            <hr class="bg-light">
+            <div class="text-center">
+                <p>&copy; 2023 Магазин цветов и подарков Lotos. Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
