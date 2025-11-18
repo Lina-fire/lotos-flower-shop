@@ -1339,3 +1339,30 @@ footer a:hover {
         font-size: 0.8rem;
     }
 }
+
+/* Стили для каталога с уменьшенными отступами */
+.catalog-grid {
+    --card-gap: 1rem; /* Одинаковое расстояние по горизонтали и вертикали */
+}
+
+.catalog-grid .row {
+    margin-left: calc(-0.5 * var(--card-gap));
+    margin-right: calc(-0.5 * var(--card-gap));
+}
+
+.catalog-grid .row > [class*='col-'] {
+    padding-left: calc(0.5 * var(--card-gap));
+    padding-right: calc(0.5 * var(--card-gap));
+    margin-bottom: var(--card-gap);
+}
+
+.catalog-grid .product-card {
+    margin-bottom: 0;
+}
+
+/* Для очень маленьких экранов можно сделать отступы еще меньше */
+@media (max-width: 576px) {
+    .catalog-grid {
+        --card-gap: 0.75rem;
+    }
+}

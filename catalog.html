@@ -87,101 +87,279 @@
 
     <!-- Каталог товаров -->
     <section class="py-5">
-        <div class="container">
-            <div class="row g-4"> <!-- Изменено: добавлен класс g-4 для равных промежутков -->
-                <!-- Карточки товаров -->
-                <div class="col-lg-3 col-md-6 col-sm-6 mb-4"> <!-- Изменено: добавлены классы для 4 карточек в строку -->
+    <div class="container">
+        <div class="catalog-grid">
+            <div class="row g-4">
+                <div class="col-lg-3 col-md-6 col-sm-6 mb-4" data-aos="fade-up" data-aos-delay="100">
                     <div class="card product-card h-100 shadow-sm">
-                        <img src="./images/букет1.png" class="card-img-top" alt="Розы и пионы" style="height: 250px; object-fit: cover;">
+                        <div class="card-img-wrapper position-relative">
+                            <img src="./images/букет1.png" class="card-img-top" alt="Розы и пионы"
+                                style="height: 250px; object-fit: cover;">
+                            <button class="btn-favorite position-absolute">
+                                <i class="far fa-heart"></i>
+                            </button>
+                        </div>
                         <div class="card-body d-flex flex-column">
                             <h5 class="card-title">Розы и пионы</h5>
                             <p class="card-text flex-grow-1">Нежный букет из свежих роз и пионов</p>
                             <div class="d-flex justify-content-between align-items-center mt-auto">
                                 <span class="fw-bold">₽ 2 490</span>
-                                <a href="#" class="btn btn-outline-danger btn-sm">Заказать</a>
+                                <div class="cart-controls">
+                                    <button class="btn btn-outline-danger btn-sm add-to-cart-btn"
+                                        title="Добавить в корзину">
+                                        <i class="fas fa-shopping-cart"></i>
+                                    </button>
+                                    <div class="quantity-controls d-none">
+                                        <button class="btn btn-sm quantity-btn minus-btn">
+                                            <i class="fas fa-minus"></i>
+                                        </button>
+                                        <span class="quantity-display mx-2">1</span>
+                                        <button class="btn btn-sm quantity-btn plus-btn">
+                                            <i class="fas fa-plus"></i>
+                                        </button>
+                                    </div>
+                                </div>
                             </div>
                         </div>
                     </div>
                 </div>
-                <div class="col-lg-3 col-md-6 col-sm-6 mb-4">
+                <div class="col-lg-3 col-md-6 col-sm-6 mb-4" data-aos="fade-up" data-aos-delay="100">
                     <div class="card product-card h-100 shadow-sm">
-                        <img src="./images/букет1.png" class="card-img-top" alt="Розы и пионы" style="height: 250px; object-fit: cover;">
+                        <div class="card-img-wrapper position-relative">
+                            <img src="./images/букет1.png" class="card-img-top" alt="Розы и пионы"
+                                style="height: 250px; object-fit: cover;">
+                            <button class="btn-favorite position-absolute">
+                                <i class="far fa-heart"></i>
+                            </button>
+                        </div>
                         <div class="card-body d-flex flex-column">
                             <h5 class="card-title">Розы и пионы</h5>
                             <p class="card-text flex-grow-1">Нежный букет из свежих роз и пионов</p>
                             <div class="d-flex justify-content-between align-items-center mt-auto">
                                 <span class="fw-bold">₽ 2 490</span>
-                                <a href="#" class="btn btn-outline-danger btn-sm">Заказать</a>
+                                <div class="cart-controls">
+                                    <button class="btn btn-outline-danger btn-sm add-to-cart-btn"
+                                        title="Добавить в корзину">
+                                        <i class="fas fa-shopping-cart"></i>
+                                    </button>
+                                    <div class="quantity-controls d-none">
+                                        <button class="btn btn-sm quantity-btn minus-btn">
+                                            <i class="fas fa-minus"></i>
+                                        </button>
+                                        <span class="quantity-display mx-2">1</span>
+                                        <button class="btn btn-sm quantity-btn plus-btn">
+                                            <i class="fas fa-plus"></i>
+                                        </button>
+                                    </div>
+                                </div>
                             </div>
                         </div>
                     </div>
                 </div>
-                <div class="col-lg-3 col-md-6 col-sm-6 mb-4">
+                <div class="col-lg-3 col-md-6 col-sm-6 mb-4" data-aos="fade-up" data-aos-delay="100">
                     <div class="card product-card h-100 shadow-sm">
-                        <img src="./images/букет2.png" class="card-img-top" alt="Розы и пионы" style="height: 250px; object-fit: cover;">
+                        <div class="card-img-wrapper position-relative">
+                            <img src="./images/букет1.png" class="card-img-top" alt="Розы и пионы"
+                                style="height: 250px; object-fit: cover;">
+                            <button class="btn-favorite position-absolute">
+                                <i class="far fa-heart"></i>
+                            </button>
+                        </div>
                         <div class="card-body d-flex flex-column">
                             <h5 class="card-title">Розы и пионы</h5>
                             <p class="card-text flex-grow-1">Нежный букет из свежих роз и пионов</p>
                             <div class="d-flex justify-content-between align-items-center mt-auto">
                                 <span class="fw-bold">₽ 2 490</span>
-                                <a href="#" class="btn btn-outline-danger btn-sm">Заказать</a>
+                                <div class="cart-controls">
+                                    <button class="btn btn-outline-danger btn-sm add-to-cart-btn"
+                                        title="Добавить в корзину">
+                                        <i class="fas fa-shopping-cart"></i>
+                                    </button>
+                                    <div class="quantity-controls d-none">
+                                        <button class="btn btn-sm quantity-btn minus-btn">
+                                            <i class="fas fa-minus"></i>
+                                        </button>
+                                        <span class="quantity-display mx-2">1</span>
+                                        <button class="btn btn-sm quantity-btn plus-btn">
+                                            <i class="fas fa-plus"></i>
+                                        </button>
+                                    </div>
+                                </div>
                             </div>
                         </div>
                     </div>
                 </div>
-                <div class="col-lg-3 col-md-6 col-sm-6 mb-4">
+                <div class="col-lg-3 col-md-6 col-sm-6 mb-4" data-aos="fade-up" data-aos-delay="100">
                     <div class="card product-card h-100 shadow-sm">
-                        <img src="./images/букет3.png" class="card-img-top" alt="Розы и пионы" style="height: 250px; object-fit: cover;">
-                        <div class="card-body d-flex flex-column">
-                            <h5 class="card-title">Розы и пионы</h5>
-                            <p class="card-text flex-grow-1">Нежный букет из свежих роз и пионов</p>
-                            <div class="d-flex justify-content-between align-items-center mt-auto">
-                                <span class="fw-bold">₽ 2 490</span>
-                                <a href="#" class="btn btn-outline-danger btn-sm">Заказать</a>
-                            </div>
+                        <div class="card-img-wrapper position-relative">
+                            <img src="./images/букет1.png" class="card-img-top" alt="Розы и пионы"
+                                style="height: 250px; object-fit: cover;">
+                            <button class="btn-favorite position-absolute">
+                                <i class="far fa-heart"></i>
+                            </button>
                         </div>
-                    </div>
-                </div>
-                <div class="col-lg-3 col-md-6 col-sm-6 mb-4">
-                    <div class="card product-card h-100 shadow-sm">
-                        <img src="./images/букет4.png" class="card-img-top" alt="Розы и пионы" style="height: 250px; object-fit: cover;">
                         <div class="card-body d-flex flex-column">
                             <h5 class="card-title">Розы и пионы</h5>
                             <p class="card-text flex-grow-1">Нежный букет из свежих роз и пионов</p>
                             <div class="d-flex justify-content-between align-items-center mt-auto">
                                 <span class="fw-bold">₽ 2 490</span>
-                                <a href="#" class="btn btn-outline-danger btn-sm">Заказать</a>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-lg-3 col-md-6 col-sm-6 mb-4">
-                    <div class="card product-card h-100 shadow-sm">
-                        <img src="./images/букет1.png" class="card-img-top" alt="Розы и пионы" style="height: 250px; object-fit: cover;">
-                        <div class="card-body d-flex flex-column">
-                            <h5 class="card-title">Розы и пионы</h5>
-                            <p class="card-text flex-grow-1">Нежный букет из свежих роз и пионов</p>
-                            <div class="d-flex justify-content-between align-items-center mt-auto">
-                                <span class="fw-bold">₽ 2 490</span>
-                                <a href="#" class="btn btn-outline-danger btn-sm">Заказать</a>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-lg-3 col-md-6 col-sm-6 mb-4">
-                    <div class="card product-card h-100 shadow-sm">
-                        <img src="./images/букет3.png" class="card-img-top" alt="Розы и пионы" style="height: 250px; object-fit: cover;">
-                        <div class="card-body d-flex flex-column">
-                            <h5 class="card-title">Розы и пионы</h5>
-                            <p class="card-text flex-grow-1">Нежный букет из свежих роз и пионов</p>
-                            <div class="d-flex justify-content-between align-items-center mt-auto">
-                                <span class="fw-bold">₽ 2 490</span>
-                                <a href="#" class="btn btn-outline-danger btn-sm">Заказать</a>
+                                <div class="cart-controls">
+                                    <button class="btn btn-outline-danger btn-sm add-to-cart-btn"
+                                        title="Добавить в корзину">
+                                        <i class="fas fa-shopping-cart"></i>
+                                    </button>
+                                    <div class="quantity-controls d-none">
+                                        <button class="btn btn-sm quantity-btn minus-btn">
+                                            <i class="fas fa-minus"></i>
+                                        </button>
+                                        <span class="quantity-display mx-2">1</span>
+                                        <button class="btn btn-sm quantity-btn plus-btn">
+                                            <i class="fas fa-plus"></i>
+                                        </button>
+                                    </div>
+                                </div>
                             </div>
                         </div>
                     </div>
                 </div>
             </div>
+        </div>
+
+        <div class="row g-4">
+                <div class="col-lg-3 col-md-6 col-sm-6 mb-4" data-aos="fade-up" data-aos-delay="100">
+                    <div class="card product-card h-100 shadow-sm">
+                        <div class="card-img-wrapper position-relative">
+                            <img src="./images/букет1.png" class="card-img-top" alt="Розы и пионы"
+                                style="height: 250px; object-fit: cover;">
+                            <button class="btn-favorite position-absolute">
+                                <i class="far fa-heart"></i>
+                            </button>
+                        </div>
+                        <div class="card-body d-flex flex-column">
+                            <h5 class="card-title">Розы и пионы</h5>
+                            <p class="card-text flex-grow-1">Нежный букет из свежих роз и пионов</p>
+                            <div class="d-flex justify-content-between align-items-center mt-auto">
+                                <span class="fw-bold">₽ 2 490</span>
+                                <div class="cart-controls">
+                                    <button class="btn btn-outline-danger btn-sm add-to-cart-btn"
+                                        title="Добавить в корзину">
+                                        <i class="fas fa-shopping-cart"></i>
+                                    </button>
+                                    <div class="quantity-controls d-none">
+                                        <button class="btn btn-sm quantity-btn minus-btn">
+                                            <i class="fas fa-minus"></i>
+                                        </button>
+                                        <span class="quantity-display mx-2">1</span>
+                                        <button class="btn btn-sm quantity-btn plus-btn">
+                                            <i class="fas fa-plus"></i>
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6 col-sm-6 mb-4" data-aos="fade-up" data-aos-delay="100">
+                    <div class="card product-card h-100 shadow-sm">
+                        <div class="card-img-wrapper position-relative">
+                            <img src="./images/букет1.png" class="card-img-top" alt="Розы и пионы"
+                                style="height: 250px; object-fit: cover;">
+                            <button class="btn-favorite position-absolute">
+                                <i class="far fa-heart"></i>
+                            </button>
+                        </div>
+                        <div class="card-body d-flex flex-column">
+                            <h5 class="card-title">Розы и пионы</h5>
+                            <p class="card-text flex-grow-1">Нежный букет из свежих роз и пионов</p>
+                            <div class="d-flex justify-content-between align-items-center mt-auto">
+                                <span class="fw-bold">₽ 2 490</span>
+                                <div class="cart-controls">
+                                    <button class="btn btn-outline-danger btn-sm add-to-cart-btn"
+                                        title="Добавить в корзину">
+                                        <i class="fas fa-shopping-cart"></i>
+                                    </button>
+                                    <div class="quantity-controls d-none">
+                                        <button class="btn btn-sm quantity-btn minus-btn">
+                                            <i class="fas fa-minus"></i>
+                                        </button>
+                                        <span class="quantity-display mx-2">1</span>
+                                        <button class="btn btn-sm quantity-btn plus-btn">
+                                            <i class="fas fa-plus"></i>
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6 col-sm-6 mb-4" data-aos="fade-up" data-aos-delay="100">
+                    <div class="card product-card h-100 shadow-sm">
+                        <div class="card-img-wrapper position-relative">
+                            <img src="./images/букет1.png" class="card-img-top" alt="Розы и пионы"
+                                style="height: 250px; object-fit: cover;">
+                            <button class="btn-favorite position-absolute">
+                                <i class="far fa-heart"></i>
+                            </button>
+                        </div>
+                        <div class="card-body d-flex flex-column">
+                            <h5 class="card-title">Розы и пионы</h5>
+                            <p class="card-text flex-grow-1">Нежный букет из свежих роз и пионов</p>
+                            <div class="d-flex justify-content-between align-items-center mt-auto">
+                                <span class="fw-bold">₽ 2 490</span>
+                                <div class="cart-controls">
+                                    <button class="btn btn-outline-danger btn-sm add-to-cart-btn"
+                                        title="Добавить в корзину">
+                                        <i class="fas fa-shopping-cart"></i>
+                                    </button>
+                                    <div class="quantity-controls d-none">
+                                        <button class="btn btn-sm quantity-btn minus-btn">
+                                            <i class="fas fa-minus"></i>
+                                        </button>
+                                        <span class="quantity-display mx-2">1</span>
+                                        <button class="btn btn-sm quantity-btn plus-btn">
+                                            <i class="fas fa-plus"></i>
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6 col-sm-6 mb-4" data-aos="fade-up" data-aos-delay="100">
+                    <div class="card product-card h-100 shadow-sm">
+                        <div class="card-img-wrapper position-relative">
+                            <img src="./images/букет1.png" class="card-img-top" alt="Розы и пионы"
+                                style="height: 250px; object-fit: cover;">
+                            <button class="btn-favorite position-absolute">
+                                <i class="far fa-heart"></i>
+                            </button>
+                        </div>
+                        <div class="card-body d-flex flex-column">
+                            <h5 class="card-title">Розы и пионы</h5>
+                            <p class="card-text flex-grow-1">Нежный букет из свежих роз и пионов</p>
+                            <div class="d-flex justify-content-between align-items-center mt-auto">
+                                <span class="fw-bold">₽ 2 490</span>
+                                <div class="cart-controls">
+                                    <button class="btn btn-outline-danger btn-sm add-to-cart-btn"
+                                        title="Добавить в корзину">
+                                        <i class="fas fa-shopping-cart"></i>
+                                    </button>
+                                    <div class="quantity-controls d-none">
+                                        <button class="btn btn-sm quantity-btn minus-btn">
+                                            <i class="fas fa-minus"></i>
+                                        </button>
+                                        <span class="quantity-display mx-2">1</span>
+                                        <button class="btn btn-sm quantity-btn plus-btn">
+                                            <i class="fas fa-plus"></i>
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
             
             <!-- Пагинация -->
             <nav aria-label="Page navigation">
