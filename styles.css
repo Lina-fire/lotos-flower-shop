@@ -867,9 +867,7 @@ footer a:hover {
         font-size: 1.4rem;
     }
 
-    .horizontal-cards {
-        gap: 1.5rem;
-    }
+    
 }
 
 @media (max-width: 768px) {
@@ -992,7 +990,8 @@ footer a:hover {
 
     .btn {
         padding: 0.4rem 1.2rem;
-        font-size: 0.9rem;
+        font-size: 0.9rem !important;
+        width: 11rem;
     }
 
     .compact-card {
@@ -1100,6 +1099,7 @@ footer a:hover {
 
 /* Адаптивность для секции */
 @media (max-width: 768px) {
+    
     .stats-overlay {
         position: relative !important;
         bottom: auto !important;
@@ -1125,7 +1125,6 @@ footer a:hover {
 }
 
 .product-card img {
-    height: 250px !important;
     width: 100% !important;
     object-fit: cover !important;
     object-position: center !important;
@@ -1365,4 +1364,411 @@ footer a:hover {
     .catalog-grid {
         --card-gap: 0.75rem;
     }
+}
+
+/* ГОРИЗОНТАЛЬНЫЕ КАРТОЧКИ - ИСПРАВЛЕННЫЕ СТИЛИ */
+.horizontal-cards-wrapper {
+    width: 100%;
+    position: relative;
+    z-index: 3;
+    padding: 2rem 0;
+    /* Показываем только на больших экранах */
+    display: block;
+}
+
+.horizontal-cards {
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    gap: 2rem;
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    padding: 1rem;
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    /* Показываем только на больших экранах */
+    display: flex;
+}
+
+.horizontal-cards::-webkit-scrollbar {
+    height: 6px;
+}
+
+.horizontal-cards::-webkit-scrollbar-track {
+    background: #f1f1f1;
+    border-radius: 3px;
+}
+
+.horizontal-cards::-webkit-scrollbar-thumb {
+    background: var(--pudro-pink);
+    border-radius: 3px;
+}
+
+/* Специфические стили для компакт-карточек в горизонтальном ряду */
+.horizontal-cards .compact-card {
+    flex: 0 0 auto;
+    width: 300px;
+    min-width: 280px;
+    max-width: 320px;
+    border: 1px solid #e0e0e0;
+    border-radius: 12px;
+    background: rgba(255, 255, 255, 0.95);
+    transition: all 0.3s ease;
+    text-align: center;
+    backdrop-filter: blur(10px);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+    position: relative;
+    overflow: hidden;
+    margin: 0;
+}
+
+/* Главная страница - ГЕРОЙ СЕКЦИЯ */
+.hero-section {
+    background: url('./images/main-image.svg');
+    background-size: cover;
+    background-position: center;
+    min-height: 600px;
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.hero-content {
+    text-align: left;
+    padding-left: 2rem;
+    position: relative;
+    z-index: 2;
+}
+
+/* Картинка в герое - скрываем на маленьких экранах */
+.main-image {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    transition: transform 0.3s ease;
+}
+
+.main-image:hover {
+    transform: scale(1.02);
+}
+
+/* Адаптивность */
+@media (max-width: 992px) {
+    .hero-content {
+        text-align: center;
+        padding-left: 0;
+    }
+
+    .hero-section h1 {
+        font-size: 2.5rem;
+    }
+
+    .shop-subtitle {
+        font-size: 1.4rem;
+    }
+}
+
+@media (max-width: 1200px) {
+    /* Скрываем горизонтальные карточки на мобильных */
+    .horizontal-cards-wrapper {
+        display: none !important;
+    }
+    
+    /* Скрываем картинку на мобильных */
+    .main-image {
+        display: none !important;
+    }
+    
+    .hero-section {
+        min-height: 500px;
+    }
+
+    .hero-section h1 {
+        font-size: 2rem;
+    }
+
+    .shop-subtitle {
+        font-size: 1.2rem;
+    }
+
+    .cart-item-image {
+        width: 60px;
+        height: 60px;
+    }
+
+    .team-avatar img {
+        width: 140px;
+        height: 140px;
+    }
+
+    .custom-swiper-button-next,
+    .custom-swiper-button-prev {
+        display: none;
+    }
+}
+
+@media (max-width: 576px) {
+    .section-title {
+        font-size: 1.25rem;
+    }
+
+    .hero-section h1 {
+        font-size: 1.75rem;
+    }
+
+    .btn {
+        padding: 0.4rem 1.2rem;
+        font-size: 0.9rem;
+    }
+}
+
+/* ОПТИМИЗИРОВАННЫЕ КНОПКИ "В КОРЗИНУ" */
+
+/* Общие стили для кнопок в карточках товаров */
+.btn-primary-wshl {
+    min-width: 120px;
+    background-color: var(--text-black) !important;
+    border-color: var(--text-black) !important;
+    color: #ffffff !important;
+    padding: 0.5rem 1rem !important;
+    font-size: 0.95rem !important;
+    transition: all 0.3s ease !important;
+    border: 2px solid var(--text-black) !important;
+    white-space: nowrap;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    flex-shrink: 0;
+}
+
+.btn-primary-wshl:hover,
+.btn-primary-wshl:focus {
+    background-color: var(--pudro-pink) !important;
+    border-color: var(--pudro-pink) !important;
+    color: #ffffff !important;
+    transform: translateY(-1px);
+    box-shadow: 0 4px 12px rgba(161, 114, 114, 0.2);
+}
+
+/* Контейнер для цены и кнопки в карточке */
+.product-card .d-flex.justify-content-between {
+    display: flex !important;
+    align-items: center !important;
+    margin-top: auto;
+    padding-top: 1rem;
+    border-top: 1px solid #f0f0f0;
+    gap: 0.75rem;
+    flex-wrap: nowrap;
+}
+
+/* Цена в карточке */
+.product-card .d-flex.justify-content-between strong {
+    font-size: 1.1rem;
+    color: var(--pudro-pink) !important;
+    flex-shrink: 0;
+    font-weight: 600;
+}
+
+/* АДАПТИВНОСТЬ ДЛЯ КНОПОК "В КОРЗИНУ" */
+
+@media (max-width: 1200px) {
+    .btn-primary-wshl {
+        min-width: 110px;
+        padding: 0.45rem 0.9rem !important;
+        font-size: 0.9rem !important;
+    }
+}
+
+@media (max-width: 992px) {
+    .product-card .d-flex.justify-content-between {
+        gap: 0.5rem;
+    }
+    
+    .btn-primary-wshl {
+        min-width: 100px;
+        padding: 0.4rem 0.8rem !important;
+        font-size: 0.85rem !important;
+    }
+    
+    .product-card .d-flex.justify-content-between strong {
+        font-size: 1rem;
+    }
+}
+
+@media (max-width: 768px) {
+    /* Адаптация для планшетов и мобильных */
+    .product-card .d-flex.justify-content-between {
+        flex-direction: row !important;
+        align-items: center !important;
+        gap: 0.75rem;
+    }
+    
+    .btn-primary-wshl {
+        min-width: 90px;
+        padding: 0.35rem 0.7rem !important;
+        font-size: 0.8rem !important;
+    }
+    
+    .product-card .d-flex.justify-content-between strong {
+        font-size: 0.95rem;
+        flex-shrink: 1;
+    }
+    
+    /* Уменьшаем отступы в карточке */
+    .product-card {
+        height: auto !important;
+        min-height: 380px;
+    }
+    
+    .product-card .card-body {
+        padding: 1rem !important;
+    }
+}
+
+@media (max-width: 576px) {
+    /* Оптимизация для маленьких экранов */
+    .product-card .d-flex.justify-content-between {
+        gap: 0.5rem;
+    }
+    
+    .btn-primary-wshl {
+        min-width: 80px;
+        padding: 0.3rem 0.6rem !important;
+        font-size: 0.75rem !important;
+    }
+    
+    .product-card .d-flex.justify-content-between strong {
+        font-size: 0.9rem;
+    }
+    
+    /* На очень маленьких экранах прячем текст, оставляем иконку */
+    .btn-primary-wshl span:not(.icon-text) {
+        display: none;
+    }
+    
+    .btn-primary-wshl i {
+        margin: 0 !important;
+    }
+    
+    /* Восстанавливаем текст при достаточном месте */
+    @media (min-width: 400px) {
+        .btn-primary-wshl span:not(.icon-text) {
+            display: inline;
+        }
+        
+        .btn-primary-wshl {
+            min-width: 100px;
+        }
+    }
+}
+
+/* Для очень маленьких экранов (до 400px) */
+@media (max-width: 400px) {
+    .product-card .d-flex.justify-content-between {
+        flex-direction: column !important;
+        align-items: flex-start !important;
+        gap: 0.5rem;
+    }
+    
+    .btn-primary-wshl {
+        width: 100%;
+        min-width: 0;
+        justify-content: center;
+    }
+    
+    .product-card .d-flex.justify-content-between strong {
+        font-size: 1rem;
+    }
+    
+    /* Показываем текст кнопки на очень маленьких в колонке */
+    .btn-primary-wshl span:not(.icon-text) {
+        display: inline !important;
+    }
+}
+
+/* Стили для кнопок в избранном (специфичные для страницы wishlist) */
+.wishlist-btn {
+    top: 10px;
+    right: 10px;
+    width: 36px;
+    height: 36px;
+    background: rgba(255, 255, 255, 0.95);
+    border-radius: 50%;
+    border: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 10;
+    transition: all 0.3s ease;
+}
+
+.wishlist-btn:hover {
+    background: white;
+    transform: scale(1.1);
+}
+
+.wishlist-btn i {
+    color: var(--pudro-pink);
+    font-size: 1.1rem;
+}
+
+/* Адаптивность для кнопок избранного */
+@media (max-width: 768px) {
+    .wishlist-btn {
+        width: 32px;
+        height: 32px;
+        top: 8px;
+        right: 8px;
+    }
+
+    .input-group-sm>.btn, .input-group-sm>.form-control, .input-group-sm>.form-select, .input-group-sm>.input-group-text {
+    padding: .25rem .5rem;
+    font-size: .875rem;
+    border-radius: var(--bs-border-radius-sm);
+    width: 2rem !important;
+}
+
+.input-group>.form-control, .input-group>.form-floating, .input-group>.form-select {
+    position: relative;
+    min-width: 0;
+}
+
+    .form-control{
+        flex: none;
+    }
+    
+    .wishlist-btn i {
+        font-size: 1rem;
+    }
+}
+
+/* Улучшенные стили для карточек товаров в избранном */
+.wishlist-page .product-card {
+    margin-bottom: 1.5rem;
+    border: 1px solid #eaeaea;
+}
+
+.wishlist-page .card-header {
+    border-bottom: 2px solid var(--pudro-pink);
+}
+
+/* Анимация при добавлении в корзину */
+@keyframes cartPulse {
+    0% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1.1);
+    }
+    100% {
+        transform: scale(1);
+    }
+}
+
+.btn-primary-wshl.added {
+    animation: cartPulse 0.3s ease;
+    background-color: var(--pudro-pink) !important;
+    border-color: var(--pudro-pink) !important;
 }
